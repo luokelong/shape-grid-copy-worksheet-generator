@@ -1,0 +1,8 @@
+{
+  "name": "Shape Grid Copy Worksheet Generator",
+  "description": "Customize grids, shapes, colors, helpers & multi-page packs for printable visual-spatial shape copying worksheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
